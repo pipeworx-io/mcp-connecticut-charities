@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/connecticut-charities",
+  "title": "Connecticut Charities",
+  "description": "Connecticut charitable solicitation: campaign/registration-number status for charities that ran…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/connecticut-charities",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-connecticut-charities",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/connecticut-charities/mcp"
+    }
+  ]
+}

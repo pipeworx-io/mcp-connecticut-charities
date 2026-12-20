@@ -1,0 +1,47 @@
+[
+  {
+    "name": "ct_charity_campaigns",
+    "description": "Campaign/registration-number status for a named charity in Connecticut (not the full registration roll; only charities that used a registered paid solicitor appear). Returns the charity registration number (CHR, with an -EXEMPT suffix where applicable), the paid solicitor engaged, campaign registration number, start and end dates, campaign status (ACTIVE, INACTIVE, CLOSED), solicitation method and, where reported, gross revenue, campaign expenses and the share retained by the charity. Source is the Connecticut Department of Consumer Protection.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Charity name or part of it, e.g. \"American Red Cross\"."
+        },
+        "status": {
+          "type": "string",
+          "description": "Optional campaign status filter: ACTIVE, INACTIVE or CLOSED."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max campaigns (1-100, default 20)."
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  },
+  {
+    "name": "ct_solicitation_credential",
+    "description": "Status of a Connecticut charitable solicitation credential (solicitation notices for campaigns, with paid solicitor and fundraising counsel registrations where present) by holder name or credential code such as \"SLN.0015518\": status, reason (e.g. CAMPAIGN COMPLETE, CAMPAIGN REPORT DELINQUENT), effective and expiry dates and address.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Holder name or part of it."
+        },
+        "code": {
+          "type": "string",
+          "description": "Full credential code, e.g. \"SLN.0015518\"."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max rows (1-100, default 20)."
+        }
+      }
+    }
+  }
+]
